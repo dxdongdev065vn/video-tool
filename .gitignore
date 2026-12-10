@@ -1,0 +1,27 @@
+# Build output (PyInstaller)
+build/
+dist/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Archive / binaries
+video_tool_v23.30
+*.rar
+*.zip
+*.exe
+
+# Machine-specific cache
+gpu_cache.json
+
+# Env / secrets
+.env
+*.env
+.venv/
+venv/
+
+# Media
+*.mp4
+*.m3u8
+*.ts
